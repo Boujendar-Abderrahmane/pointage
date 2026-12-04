@@ -1778,7 +1778,7 @@ if ("serviceWorker" in navigator) {
   });
 }
 
-var APP_V = "11", VMIS = "";
+var APP_V = "12", VMIS = "";
 (function () {
   var m = document.querySelector('meta[name="app-version"]');
   if (m && m.content !== APP_V) VMIS = "Files out of sync: index.html v" + m.content + ", app.js v" + APP_V + ". Open the app online and reload twice.";
